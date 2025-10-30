@@ -1,0 +1,10 @@
+[BATALHA]
+Marina convoca seu Oddish para lutar contra voce.
+
+N: Oddish
+F: P
+H: 6
+S: 2
+E: 12
+P: 1
+17;17

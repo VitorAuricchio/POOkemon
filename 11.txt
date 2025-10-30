@@ -1,0 +1,10 @@
+[BATALHA]
+O treinador com seu Charmander avanca contra voce para testar suas habilidades.
+
+N: Charmander
+F: F
+H: 3
+S: 8
+E: 8
+P: 1
+8;8

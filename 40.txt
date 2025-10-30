@@ -1,0 +1,10 @@
+[CAPTURA]
+Voce tenta capturar Venusaur enquanto ele luta sob o controle da Rocket.
+
+N: Venusaur
+F: P
+H: 12
+S: 10
+E: 15
+P:
+41;41

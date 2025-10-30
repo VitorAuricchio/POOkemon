@@ -1,0 +1,18 @@
+[BATALHA]
+Kael envia seus Pokemon fogo para testar sua forca.
+
+N: Magmar
+F: F
+H: 12
+S: 8
+E: 14
+P: 2
+35;35
+
+N: Charmeleon
+F: F
+H: 13
+S: 8
+E: 15
+P: 2
+35;35

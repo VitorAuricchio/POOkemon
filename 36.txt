@@ -1,0 +1,10 @@
+[BATALHA]
+Blastoise avanca furioso, controlado pelas maquinas da Rocket.
+
+N: Blastoise
+F: A
+H: 13
+S: 8
+E: 16
+P: 3
+38;38

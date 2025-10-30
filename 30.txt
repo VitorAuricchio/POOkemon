@@ -1,0 +1,10 @@
+[BATALHA]
+Na montanha, moradores pedem ajuda apos ataque de um Ponyta, controlado pela equipe Rocket.
+
+N: Ponyta
+F: F
+H: 5
+S: 7
+E: 12
+P:
+32;32

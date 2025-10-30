@@ -1,0 +1,10 @@
+[BATALHA]
+Charizard (FINAL BOSS) ergue voo e dispara chamas devastadoras contra voce.
+
+N: Charizard (FINAL BOSS)
+F: F
+H: 16
+S: 10
+E: 20
+P: 5
+44;5

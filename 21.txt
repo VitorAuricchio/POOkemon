@@ -1,0 +1,10 @@
+[BATALHA]
+O Growlithe parte para o ataque obedecendo os Rockets.
+
+N: Growlithe
+F: F
+H: 8
+S: 7
+E: 16
+P: 1
+23;23

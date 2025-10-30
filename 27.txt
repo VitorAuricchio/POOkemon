@@ -1,0 +1,18 @@
+[BATALHA]
+Tiago libera seus Pokemon agua para testar voce.
+
+N: Poliwag
+F: A
+H: 7
+S: 6
+E: 13
+P: 2
+29;29
+
+N: Seadra
+F: A
+H: 8
+S: 1
+E: 6
+P: 2
+29;29

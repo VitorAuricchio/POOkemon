@@ -1,0 +1,10 @@
+[CAPTURA]
+Voce tenta capturar Blastoise mesmo em meio a furia e ao controle da Rocket.
+
+N: Blastoise
+F: A
+H: 11
+S: 9
+E: 14
+P:
+38;38

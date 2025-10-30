@@ -1,0 +1,5 @@
+Voce deixa a vila e se despede do Professor Amaranth, iniciando sua jornada. A estrada principal se divide em tres caminhos. Um bosque sombrio a esquerda, uma praia silenciosa a direita e uma estrada de terra que segue reto ate as proximas cidades. Ha rumores de que a Equipe Rocket foi vista por toda regiao, e cada direcao pode esconder perigos ou aliados inesperados.
+
+#2: Seguir para o bosque
+#3: Seguir para a praia
+#4: Seguir para a estrada

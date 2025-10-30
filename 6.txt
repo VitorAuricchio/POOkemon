@@ -1,0 +1,10 @@
+[BATALHA]
+O Paras avanca contra voce tentando se defender.
+
+N: Paras
+F: P
+H: 3
+S: 8
+E: 8
+P: 1
+8;8

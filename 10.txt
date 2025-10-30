@@ -1,0 +1,10 @@
+[CAPTURA]
+Voce tenta capturar o Krabby ainda enfraquecido pela rede.
+
+N: Krabby
+F: A
+H: 7
+S: 6
+E: 9
+P:
+8;8

@@ -1,0 +1,10 @@
+[BATALHA]
+Na floresta, maquinas da Rocket drenam energia de um Bellsprout.
+
+N: Bellsprout
+F: P
+H: 8
+S: 6
+E: 9
+P:
+32;32

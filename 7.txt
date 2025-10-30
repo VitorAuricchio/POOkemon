@@ -1,0 +1,10 @@
+[CAPTURA]
+Voce tenta capturar o Paras, que resiste dentro da Pokebola.
+
+N: Paras
+F: P
+H: 3
+S: 8
+E: 8
+P:
+8;8
